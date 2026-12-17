@@ -10,7 +10,7 @@
 
 ###
 
-<p align="left">📚 I'm currently pursuing computer vision and smart controll major at HCMUS<br><br>🌱 Visit my personal site: nguyenthinh.id.vn</p>
+<p align="left">📚 I'm currently pursuing computer vision and smart intelligent cognitive at HCMUS<br><br>🌱 Visit my personal site: nguyenthinh.id.vn</p>
 
 ###
 
